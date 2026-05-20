@@ -1,0 +1,17 @@
+{
+  "name": "pc-first-calculator",
+  "version": "1.0.0",
+  "description": "A wide-screen Electron calculator with auth, history, advanced controls, and a local AI helper.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node tests/core.test.js"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  },
+  "dependencies": {
+    "mathjs": "^15.2.0",
+    "plotly.js-dist-min": "^3.5.1"
+  }
+}
